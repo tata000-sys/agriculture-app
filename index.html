@@ -201,7 +201,7 @@ function characterPath(){
   if(!latest)return `./${selectedCrop}_05.png`;
   const p=moisturePercent(numberOf(latest.soil)),t=numberOf(latest.temperature),h=numberOf(latest.humidity);
   const soil=Number.isFinite(p)?(p<settings.dryThreshold?0:p>70?2:1):1;
-  const env=Number.isFinite(t)&&t>30?2:Number.isFinite(t)&&t<18?0:Number.isFinite(h)&&h>80?2:Number.isFinite(h)&&h<50?0:1;
+　const env=Number.isFinite(t)&&t>30?2:Number.isFinite(t)&&t<=19?0:1;
   return `./${selectedCrop}_${String(env*3+soil+1).padStart(2,"0")}.png`;
 }
 function renderCharacter(){
