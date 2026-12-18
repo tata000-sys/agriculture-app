@@ -142,9 +142,9 @@ footer{color:var(--muted);font-size:.76rem;line-height:1.7;padding:18px 4px}
 const CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQLhhkEBQsOqZYf22GXf0cq6wlTXO1e6iP99o6c3X6FK8NqQLn86RysUy_hctPsnUABHxpnyFc-8R7G/pub?gid=0&single=true&output=csv";
 const $=id=>document.getElementById(id);
 const crops={
-  cucumber:{name:"キュウリ",girl:"キュウリちゃん",badge:"🥒 水分多めタイプ",trait:"乾燥に注意",description:"キュウリは水分を必要とする野菜です。土の乾きすぎに注意しながら、朝・夕方を目安に状態を確認しましょう。",dryThreshold:35,recoveryThreshold:45},
+  cucumber:{name:"キュウリ",girl:"キュウリちゃん",badge:"🥒 水分多めタイプ",trait:"乾燥に注意",description:"キュウリは水分を必要とする野菜です。土の乾きすぎに注意しながら、朝・夕方を目安に状態を確認しましょう。濱岡先輩の好み",dryThreshold:35,recoveryThreshold:45},
   tomato:{name:"トマト",girl:"トマトちゃん",badge:"🍅 標準タイプ",trait:"過湿にも注意",description:"トマトは水分を与えすぎない管理も大切です。土の状態を見ながら、乾燥と過湿の両方に気をつけましょう。",dryThreshold:30,recoveryThreshold:40},
-  sweetpotato:{name:"サツマイモ",girl:"サツマイモちゃん",badge:"🍠 乾燥に比較的強いタイプ",trait:"水はけを重視",description:"サツマイモは比較的乾燥に強い一方、過湿を避けたい野菜です。植え付け直後などは乾燥しすぎないように確認しましょう。",dryThreshold:25,recoveryThreshold:35}
+  sweetpotato:{name:"サツマイモ",girl:"サツマイモちゃん",badge:"🍠 乾燥に比較的強いタイプ",trait:"水はけを重視",description:"サツマイモは比較的乾燥に強い一方、過湿を避けたい野菜です。植え付け直後などは乾燥しすぎないように確認しましょう。しんや先輩の好み",dryThreshold:25,recoveryThreshold:35}
 };
 const SETTINGS_KEY="agriWaterSettingsV2",PROFILES_KEY="agriCropProfilesV1",STATE_KEY="agriWaterStateV2",CROP_KEY="agriSelectedCropV2";
 let selectedCrop="cucumber",latest=null,allData=[];
